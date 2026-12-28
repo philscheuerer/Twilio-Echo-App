@@ -1,7 +1,11 @@
-#.env
+.env
 venv/
 __pycache__/
 *.pyc
 *.pyo
 .DS_Store
 
+.env.*
+!.env.example
+!.env.sample
+!.env.template
